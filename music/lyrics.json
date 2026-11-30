@@ -1,0 +1,87 @@
+{
+  "lagu.mp3": {
+    "language": "jw",
+    "lyrics": [
+      "Tapi aku sayang wegah kelangan",
+      "Tak jogo tenanan mboten ngge dolanan",
+      "Ndah bungahe saget sesandingan",
+      "Kalih ndoro ayu sing tak gadang gadang",
+      "Bakal tak eman eman",
+      "Tak sayang sayang",
+      "Cah ayu sigarane atiku",
+      "Manise esem guyumu",
+      "Garai kesemsem ning saben wektu"
+    ]
+  },
+  "lagu3.mp3": {
+    "language": "en",
+    "lyrics": [
+      "Don't change yourself just to please somebody else.",
+      "People come and go; opinions always change.",
+      "Stay true to yourself, even if somebody doesn't like who you are.",
+      "Never let go of your dream, even when nobody believes in it.",
+      "Keep moving forward, even when the road gets hard.",
+      "Stay true to yourself.",
+      "Believe in your dream.",
+      "Uh, one day you'll understand."
+    ],
+    "manual_words": [
+      {
+        "start": 31.2,
+        "end": 32.68,
+        "text": "Mm-hmm.",
+        "line_start": true
+      }
+    ]
+  },
+  "lagu4.mp3": {
+    "language": "en",
+    "lyrics": [
+      "I don't know where to start",
+      "But to show you the shape of my heart....",
+      "I'm lookin' back on things I've done",
+      "I never wanna play the same old part",
+      "I'll keep you in the dark (keep you in the dark)",
+      "Now let me show you the shape of my heart"
+    ]
+  },
+  "lagu5.mp3": {
+    "language": "jw",
+    "lyrics": [
+      "Akhir tahun wes kari itungan dino",
+      "Rolas sasi tak lewati",
+      "Full keloro loro",
+      "Mugo mugo taun ngarep",
+      "Paringi lancar rejeki",
+      "Sedih susah ampun katut amin Gusti"
+    ]
+  },
+  "lagu6.mp3": {
+    "language": "id",
+    "lyrics": [
+      "Nanti kau tahu artinya sepi",
+      "Bagaikan pisau menghiris hati",
+      "Nanti kau tahu artinya rindu",
+      "Bagai tersusuk duri sembilu",
+      "Batin akan tersiksa",
+      "Jasad pasti menanah",
+      "Olehnya"
+    ]
+  },
+  "lagu7.mp3": {
+    "language": "jw",
+    "lyrics": [
+      "Maju wedi yen ra dadi",
+      "Mundur mengko mesti getun",
+      "Rapenak - rapenak",
+      "Rasane ra penak",
+      "Rina wengi tansah kethok-kethok en",
+      "marang sliramu Dahlia",
+      "Kembangku Dahlia",
+      "Panyuwunku",
+      "Muga gandeng tanganmu",
+      "Nganti tekaning patiku",
+      "Dahlia Sayangku"
+    ]
+  }
+}
