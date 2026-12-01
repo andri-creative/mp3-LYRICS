@@ -43,7 +43,21 @@ terminal while the song plays.
 
 On the first run, Faster Whisper downloads the configured model. The program
 then plays the selected song and prints its lyrics in time with playback.
-Press `Ctrl+C` to stop.
+By default, an ASCII dancer is also shown beside the lyrics. Its poses follow
+estimated beats detected from changes in audio energy. Press `Ctrl+C` to stop.
+
+Set `DANCE_ANIMATION` in `config.py` to enable or disable the animation:
+
+```python
+DANCE_ANIMATION = True   # Enabled
+# DANCE_ANIMATION = False  # Disabled
+```
+
+If beat analysis fails or finds no beats, the program prints a warning and uses
+a timer-based dance instead. The visual animation requires an interactive
+terminal; lyrics still play without animation otherwise.
+When the animation dashboard is active, the current lyric word is highlighted.
+Plain lyric mode remains unchanged.
 
 ## Adding a song
 

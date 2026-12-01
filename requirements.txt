@@ -3,3 +3,4 @@ faster-whisper
 demucs
 pydub
 av<19
+numpy

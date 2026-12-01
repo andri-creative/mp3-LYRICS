@@ -1,5 +1,6 @@
 
-MUSIC_FILE = "music/lagu.mp3"
+MUSIC_FILE = "music/lagu6.mp3"
+DANCE_ANIMATION = True
 
 WHISPER_MODEL = "small"
 WHISPER_DEVICE = "cpu"

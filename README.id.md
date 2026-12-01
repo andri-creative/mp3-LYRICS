@@ -44,7 +44,23 @@ terminal saat lagu diputar.
 
 Pada penggunaan pertama, Faster Whisper akan mengunduh model yang dipilih.
 Program lalu memutar lagu dan menampilkan lirik mengikuti waktu pemutaran.
-Tekan `Ctrl+C` untuk berhenti.
+Secara default, penari ASCII juga ditampilkan di samping lirik. Gerakannya
+mengikuti perkiraan beat dari perubahan energi audio. Tekan `Ctrl+C` untuk
+berhenti.
+
+Atur `DANCE_ANIMATION` di `config.py` untuk mengaktifkan atau menonaktifkan
+animasi:
+
+```python
+DANCE_ANIMATION = True   # Aktif
+# DANCE_ANIMATION = False  # Nonaktif
+```
+
+Jika beat tidak dapat dianalisis atau tidak terdeteksi, program memberi
+peringatan dan animasi memakai tempo bertimer. Animasi visual memerlukan
+terminal interaktif; tanpa itu lirik tetap tampil tanpa animasi.
+Saat dashboard animasi aktif, kata yang sedang dinyanyikan disorot.
+Mode lirik biasa tidak berubah.
 
 ## Cara menambahkan lagu
 
